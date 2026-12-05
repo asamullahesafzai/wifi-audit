@@ -1,0 +1,15 @@
+Package: wifi-audit
+Version: @VERSION@
+Section: net
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.8), aircrack-ng, iw, wireless-tools, hashcat, hcxdumptool, hcxtools, reaver, pixiewps
+Maintainer: @MAINTAINER@
+Description: modular Wi-Fi discovery, capture and audit toolkit
+ Advanced Wi-Fi auditing toolkit built around aircrack-ng, hcxtools and
+ hashcat. It provides discovery, client enumeration, monitor-mode control,
+ handshake and PMKID capture, hashcat conversion and cracking, WPS auditing,
+ automated campaigns, and JSON/Markdown reporting.
+ .
+ For authorized security testing only. Use it only on networks you own or
+ have explicit written permission to assess.

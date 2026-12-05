@@ -1,0 +1,12 @@
+#!/bin/sh
+# Launcher for the Wi-Fi Audit Toolkit.
+# The @DATADIR@ placeholder is replaced by make during installation.
+set -eu
+
+DATADIR='@DATADIR@'
+if [ ! -f "$DATADIR/main.py" ]; then
+    echo "wifi-audit: runtime files not found at $DATADIR" >&2
+    exit 1
+fi
+
+exec "${PYTHON:-python3}" "$DATADIR/main.py" "$@"

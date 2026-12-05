@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build / packaging artifacts
+build/
+dist/
+*.deb
+
+# Generated engagement data - never commit captures or recovered keys
+captures/
+*.cap
+*.pcap
+*.pcapng
+*.csv
+*.22000
+*.potfile
+report.json
+report.md
+networks.json
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
