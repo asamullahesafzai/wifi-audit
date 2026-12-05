@@ -23,7 +23,7 @@ installs the `wifi-audit` command:
 
 ```bash
 sudo apt update && sudo apt install -y git make
-git clone https://github.com/YOUR_USERNAME/wifi-audit.git wifi_audit
+git clone https://github.com/asamullahesafzai/wifi-audit.git wifi_audit
 cd wifi_audit
 sudo bash install.sh
 sudo wifi-audit --help
@@ -46,7 +46,7 @@ Use this if you prefer to control each step:
 
 ```bash
 sudo apt update && sudo apt install -y git make
-git clone https://github.com/YOUR_USERNAME/wifi-audit.git wifi_audit
+git clone https://github.com/asamullahesafzai/wifi-audit.git wifi_audit
 cd wifi_audit
 
 make deps               # install aircrack-ng, hcxdumptool, hashcat, ...
@@ -73,7 +73,7 @@ Build a local Debian package, then let `apt` resolve its dependencies:
 
 ```bash
 sudo apt update && sudo apt install -y git make
-git clone https://github.com/YOUR_USERNAME/wifi-audit.git wifi_audit
+git clone https://github.com/asamullahesafzai/wifi-audit.git wifi_audit
 cd wifi_audit
 
 make deb
