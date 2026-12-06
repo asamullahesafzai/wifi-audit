@@ -1,4 +1,4 @@
-# Wi-Fi Audit Toolkit
+﻿# Wi-Fi Audit Toolkit
 
 A modular Wi-Fi auditing toolkit built around the `aircrack-ng`, `hcxtools` and
 `hashcat` suites. Discovery, adapter control, capture, PMKID collection, WPS
@@ -133,7 +133,7 @@ used on networks you are authorized to test.
 
 On Windows the toolkit still runs, but only the **read-only scan** works, via
 `netsh wlan show networks mode=bssid` (English locale). Windows may require
-**location services** to be enabled (Settings → Privacy & security → Location)
+**location services** to be enabled (Settings â†’ Privacy & security â†’ Location)
 and/or an elevated terminal for `netsh` to return WLAN information. Everything
 else prints a clear message explaining that Linux is required. For the full
 workflow use Kali, Parrot, or WSL2 with a USB adapter passed through.
@@ -162,16 +162,16 @@ workflow use Kali, Parrot, or WSL2 with a USB adapter passed through.
 
 Results are written to `captures/` by default:
 
-- `scan-*.csv` — raw scan output
-- `networks.json` — cached scan results (used to resolve targets later)
-- `stations-*.csv` — raw client-discovery output
-- `<essid-or-bssid>-<timestamp>-01.cap` — captured packets
-- `<essid-or-bssid>-<timestamp>-01.csv` — capture metadata
-- `<essid-or-bssid>-<timestamp>.pcapng` — PMKID/EAPOL capture
-- `<capture-stem>.22000` — hashcat hash file
-- `hashcat.potfile` — recovered keys (hashcat potfile)
-- `report.json` — structured engagement state
-- `report.md` — human-readable report
+- `scan-*.csv` â€” raw scan output
+- `networks.json` â€” cached scan results (used to resolve targets later)
+- `stations-*.csv` â€” raw client-discovery output
+- `<essid-or-bssid>-<timestamp>-01.cap` â€” captured packets
+- `<essid-or-bssid>-<timestamp>-01.csv` â€” capture metadata
+- `<essid-or-bssid>-<timestamp>.pcapng` â€” PMKID/EAPOL capture
+- `<capture-stem>.22000` â€” hashcat hash file
+- `hashcat.potfile` â€” recovered keys (hashcat potfile)
+- `report.json` â€” structured engagement state
+- `report.md` â€” human-readable report
 
 ---
 
@@ -264,7 +264,7 @@ sudo python3 main.py -i wlan0 --capture --target 1 \
   --capture-duration 45 --retries 3
 ```
 
-Optional, **authorized testing only** — nudge a client to reconnect so the
+Optional, **authorized testing only** â€” nudge a client to reconnect so the
 4-way handshake is captured faster:
 
 ```bash
@@ -350,13 +350,13 @@ sudo python3 main.py -i wlan0 --auto \
 
 Useful campaign options:
 
-- `--max-targets N` — cap the number of selected APs (`0` = no cap)
-- `--min-signal DBM` — skip weak APs (default `-95`)
-- `--security TEXT` — keep only APs whose security matches (e.g. `WPA2`)
-- `--no-stations` / `--stations-duration N` — control client discovery
-- `--no-hashcat` — use `aircrack-ng` for cracking
-- `--deauth` — opt in to deauthentication during capture
-- `--yes` — skip the confirmation (for non-interactive runs)
+- `--max-targets N` â€” cap the number of selected APs (`0` = no cap)
+- `--min-signal DBM` â€” skip weak APs (default `-95`)
+- `--security TEXT` â€” keep only APs whose security matches (e.g. `WPA2`)
+- `--no-stations` / `--stations-duration N` â€” control client discovery
+- `--no-hashcat` â€” use `aircrack-ng` for cracking
+- `--deauth` â€” opt in to deauthentication during capture
+- `--yes` â€” skip the confirmation (for non-interactive runs)
 
 ### Restore an adapter
 
@@ -476,3 +476,6 @@ before making changes.
 This software is provided for education and authorized security testing. You are
 responsible for complying with all applicable laws. The authors accept no
 liability for misuse or damage.
+
+
+
