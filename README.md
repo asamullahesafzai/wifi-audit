@@ -133,7 +133,7 @@ used on networks you are authorized to test.
 
 On Windows the toolkit still runs, but only the **read-only scan** works, via
 `netsh wlan show networks mode=bssid` (English locale). Windows may require
-**location services** to be enabled (Settings â†’ Privacy & security â†’ Location)
+**location services** to be enabled (Settings -> Privacy & security -> Location)
 and/or an elevated terminal for `netsh` to return WLAN information. Everything
 else prints a clear message explaining that Linux is required. For the full
 workflow use Kali, Parrot, or WSL2 with a USB adapter passed through.
@@ -476,6 +476,7 @@ before making changes.
 This software is provided for education and authorized security testing. You are
 responsible for complying with all applicable laws. The authors accept no
 liability for misuse or damage.
+
 
 
 
